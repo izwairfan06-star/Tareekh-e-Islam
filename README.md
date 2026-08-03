@@ -1,16 +1,52 @@
-# React + Vite
+# 📖 Tareekh-e-Islam (تاریخ اسلام)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, interactive, and responsive web archive designed to bring authentic Islamic historical events, timelines, and prominent figures to life. Built with **React** and **Vite**, this platform offers a seamless user experience with full bilingual support (English & Urdu), dynamic theme toggling (Dark/Light mode), dynamic search, and interactive detailed modal popups.
 
-Currently, two official plugins are available:
+## 🔗 Quick Links
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* **🚀 Live Demo:** [View Live Site](https://your-live-demo-link.vercel.app)
+* **💼 LinkedIn:** [Izwa Irfan](https://www.linkedin.com/in/izwa-irfan)
+## ✨ Key Features
+* **🌐 Bilingual Support (English & Urdu):** Seamlessly toggle between English and Urdu with custom typography and right-to-left (RTL) layout adjustments.
+* **🌓 Dark / Light Mode:** Built-in theme toggle for optimal viewing in any environment.
+* **📜 Interactive History Timeline:** Step-by-step chronological navigation from early history to key Islamic eras.
+* **🔍 Search & Discovery:** Global search bar to quickly filter through historical personalities, events, and categories.
+* **📚 Categorized Knowledge Base:**
+  * **Prophets (قصص الأنبياء):** Detailed biographical histories and Quranic references.
+  * **Khulafa (خلفائے راشدین):** Comprehensive timelines and achievements of the Rightly Guided Caliphs.
+  * **Battles & Empires (غزوات وسلطنتیں):** Major historic conflicts and dynasties.
+  * **Scholars & Polymaths (علماء ودانشور):** Life and works of influential Islamic scholars and thinkers.
+* **🪟 In-Depth Detail Modals:** Clickable cards opening modal views rich with historical overviews, primary sources, Hadith citations, and key takeaways.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🛠️ Tech Stack
+* **Frontend:** React.js (Vite)
+* **Styling:** CSS Modules (`.module.css`) for encapsulated component design
+* **Data Layer:** Local JSON datasets for fast client-side performance
+## 📁 Project Architecture
+```text
+src/
+├── assets/          # Static assets and images
+├── Components/      # Reusable UI components
+│   ├── Card.jsx
+│   ├── DetailModal.jsx
+│   ├── Footer.jsx
+│   ├── Hero.jsx
+│   ├── Navbar.jsx
+│   ├── SearchBar.jsx
+│   └── Timeline.jsx
+├── Data/            # Structured JSON data sources
+│   ├── Battle.json
+│   ├── Empires.json
+│   ├── History.json
+│   ├── Khulafa.json
+│   ├── Prophets.json
+│   ├── Scholars.json
+│   └── Timeline.json
+├── Pages/           # Main view components
+│   ├── Battles.jsx
+│   ├── Empires.jsx
+│   ├── Home.jsx
+│   ├── Khulafa.jsx
+│   ├── Prophets.jsx
+│   └── Scholars.jsx
+└── Styles/          # Modular CSS files for pages and components
