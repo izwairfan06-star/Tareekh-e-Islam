@@ -1,0 +1,148 @@
+{
+  "empires": [
+    {
+      "id": "e1",
+      "name_en": "Rashidun Caliphate",
+      "name_ur": "خلافتِ راشدہ",
+      "period_en": "632 CE – 661 CE",
+      "period_ur": "632ء – 661ء",
+      "desc_en": "The first Islamic Caliphate established after the passing of Prophet Muhammad (PBUH), known for justice, unity, and rapid expansion.",
+      "desc_ur": "رسول اللہ ﷺ کے وصال کے بعد قائم ہونے والی پہلی اسلامی خلافت، جو عدل، اتحاد اور تیز فتوحات کے لیے مشہور ہے۔",
+      "detail_en": "## Overview\nThe Rashidun Caliphate was led by the four Rightly Guided Caliphs: Abu Bakr, Umar, Uthman, and Ali (R.A.). It established the foundations of Islamic governance.\n\n## Capital\n• Madinah\n• Kufa (during Ali's caliphate)\n\n## Major Achievements\n• United the Muslim Ummah.\n• Preserved and spread Islam.\n• Expanded into Syria, Iraq, Egypt, and Persia.\n• Compilation and standardization of the Holy Qur'an.\n\n## Notable Rulers\n• Abu Bakr (R.A.)\n• Umar ibn Al-Khattab (R.A.)\n• Uthman ibn Affan (R.A.)\n• Ali ibn Abi Talib (R.A.)",
+      "detail_ur": "## تعارف\nخلافتِ راشدہ چار خلفائے راشدین کے دور پر مشتمل تھی۔ اسی دور میں اسلامی حکومت کی مضبوط بنیاد رکھی گئی۔\n\n## دارالحکومت\n• مدینہ منورہ\n• کوفہ (حضرت علی رضی اللہ عنہ کے دور میں)\n\n## اہم خدمات\n• امت مسلمہ کو متحد کیا۔\n• اسلام کو محفوظ اور پھیلایا۔\n• شام، عراق، مصر اور فارس تک سلطنت کو وسعت دی۔\n• قرآن مجید کی جمع و تدوین مکمل ہوئی۔"
+    },
+    {
+      "id": "e2",
+      "name_en": "Umayyad Caliphate",
+      "name_ur": "خلافتِ اُمویہ",
+      "period_en": "661 CE – 750 CE",
+      "period_ur": "661ء – 750ء",
+      "desc_en": "The first hereditary Islamic dynasty that expanded the Islamic world across three continents.",
+      "desc_ur": "اسلام کی پہلی موروثی خلافت جس نے سلطنت کو تین براعظموں تک وسعت دی۔",
+      "detail_en": "## Overview\nFounded by Muawiyah ibn Abi Sufyan (R.A.), the Umayyad Caliphate became one of the largest empires in history.\n\n## Capital\n• Damascus\n\n## Major Achievements\n• Expanded into Spain, North Africa, Central Asia, and the Indian subcontinent.\n• Introduced administrative reforms.\n• Built the Dome of the Rock.\n\n## Notable Rulers\n• Muawiyah I\n• Abd al-Malik\n• Al-Walid I",
+      "detail_ur": "## تعارف\nخلافتِ اُمویہ کی بنیاد حضرت معاویہ رضی اللہ عنہ نے رکھی۔ یہ اسلامی تاریخ کی عظیم سلطنتوں میں سے ایک تھی۔\n\n## دارالحکومت\n• دمشق\n\n## اہم خدمات\n• اسپین، شمالی افریقہ اور وسطی ایشیا تک فتوحات۔\n• انتظامی اصلاحات۔\n• قبۃ الصخرہ کی تعمیر۔"
+    },
+    {
+      "id": "e3",
+      "name_en": "Abbasid Caliphate",
+      "name_ur": "خلافتِ عباسیہ",
+      "period_en": "750 CE – 1258 CE",
+      "period_ur": "750ء – 1258ء",
+      "desc_en": "A golden age of Islamic civilization known for science, education, literature, and culture.",
+      "desc_ur": "اسلامی تہذیب کا سنہری دور، جو علم، سائنس، ادب اور ثقافت کے لیے مشہور ہے۔",
+      "detail_en": "## Overview\nThe Abbasid Caliphate moved the capital to Baghdad and oversaw the Islamic Golden Age.\n\n## Capital\n• Baghdad\n\n## Major Achievements\n• Established Bayt al-Hikmah (House of Wisdom).\n• Advanced medicine, astronomy, mathematics, and engineering.\n• Encouraged translation of scientific works.\n\n## Notable Rulers\n• Abu al-Abbas al-Saffah\n• Harun al-Rashid\n• Al-Ma'mun",
+      "detail_ur": "## تعارف\nخلافتِ عباسیہ کا دارالحکومت بغداد تھا اور اسی دور کو اسلامی سنہری دور کہا جاتا ہے۔\n\n## دارالحکومت\n• بغداد\n\n## اہم خدمات\n• بیت الحکمہ کا قیام۔\n• طب، فلکیات، ریاضی اور سائنس میں ترقی۔\n• علمی کتابوں کے تراجم۔"
+    },
+    {
+      "id": "e4",
+      "name_en": "Ottoman Empire",
+      "name_ur": "سلطنتِ عثمانیہ",
+      "period_en": "1299 CE – 1922 CE",
+      "period_ur": "1299ء – 1922ء",
+      "desc_en": "One of the longest-lasting and most influential Islamic empires in history.",
+      "desc_ur": "اسلامی تاریخ کی سب سے طویل اور بااثر سلطنتوں میں سے ایک۔",
+      "detail_en": "## Overview\nFounded by Osman I, the Ottoman Empire ruled parts of Europe, Asia, and Africa for over six centuries.\n\n## Capital\n• Bursa\n• Edirne\n• Istanbul\n\n## Major Achievements\n• Conquered Constantinople in 1453.\n• Protected the Holy Cities.\n• Built magnificent mosques and institutions.\n\n## Notable Rulers\n• Osman I\n• Mehmed II\n• Suleiman the Magnificent",
+      "detail_ur": "## تعارف\nسلطنتِ عثمانیہ کی بنیاد عثمان اول نے رکھی اور یہ چھ سو سال سے زائد عرصہ قائم رہی۔\n\n## دارالحکومت\n• بورصہ\n• ادرنہ\n• استنبول\n\n## اہم خدمات\n• قسطنطنیہ کی فتح۔\n• حرمین شریفین کی خدمت۔\n• عظیم مساجد اور تعلیمی اداروں کی تعمیر۔"
+    },
+    {
+      "id": "e5",
+      "name_en": "Mughal Empire",
+      "name_ur": "مغلیہ سلطنت",
+      "period_en": "1526 CE – 1857 CE",
+      "period_ur": "1526ء – 1857ء",
+      "desc_en": "A powerful Islamic empire in the Indian subcontinent known for architecture, administration, and culture.",
+      "desc_ur": "برصغیر کی عظیم اسلامی سلطنت، جو فنِ تعمیر، انتظامیہ اور ثقافت کے لیے مشہور ہے۔",
+      "detail_en": "## Overview\nFounded by Babur after the First Battle of Panipat, the Mughal Empire ruled much of the Indian subcontinent.\n\n## Capital\n• Agra\n• Delhi\n\n## Major Achievements\n• Built the Taj Mahal.\n• Improved administration and trade.\n• Encouraged art and architecture.\n\n## Notable Rulers\n• Babur\n• Humayun\n• Akbar\n• Jahangir\n• Shah Jahan\n• Aurangzeb",
+      "detail_ur": "## تعارف\nمغلیہ سلطنت کی بنیاد ظہیر الدین بابر نے رکھی۔ اس سلطنت نے برصغیر پر طویل عرصہ حکومت کی۔\n\n## دارالحکومت\n• آگرہ\n• دہلی\n\n## اہم خدمات\n• تاج محل کی تعمیر۔\n• مضبوط انتظامی نظام۔\n• فنِ تعمیر اور ثقافت کا فروغ۔"
+    },
+  {
+    "id": "e6",
+    "name_en": "Fatimid Caliphate",
+    "name_ur": "خلافتِ فاطمیہ",
+    "period_en": "909 CE – 1171 CE",
+    "period_ur": "909ء – 1171ء",
+    "desc_en": "A major Islamic caliphate that ruled North Africa and Egypt.",
+    "desc_ur": "شمالی افریقہ اور مصر پر حکومت کرنے والی ایک اہم اسلامی خلافت۔"
+  },
+  {
+    "id": "e7",
+    "name_en": "Ayyubid Sultanate",
+    "name_ur": "سلطنتِ ایوبیہ",
+    "period_en": "1171 CE – 1260 CE",
+    "period_ur": "1171ء – 1260ء",
+    "desc_en": "Founded by Salahuddin Ayyubi, famous for recapturing Jerusalem.",
+    "desc_ur": "سلطان صلاح الدین ایوبی کی قائم کردہ سلطنت، جو بیت المقدس کی فتح کے لیے مشہور ہے۔"
+  },
+  {
+    "id": "e8",
+    "name_en": "Mamluk Sultanate",
+    "name_ur": "سلطنتِ مملوک",
+    "period_en": "1250 CE – 1517 CE",
+    "period_ur": "1250ء – 1517ء",
+    "desc_en": "An Islamic empire that ruled Egypt and Syria and defeated the Mongols.",
+    "desc_ur": "مصر اور شام پر حکومت کرنے والی اسلامی سلطنت جس نے منگولوں کو شکست دی۔"
+  },
+  {
+    "id": "e9",
+    "name_en": "Seljuk Empire",
+    "name_ur": "سلطنتِ سلجوقیہ",
+    "period_en": "1037 CE – 1194 CE",
+    "period_ur": "1037ء – 1194ء",
+    "desc_en": "A powerful Sunni Muslim empire that ruled Persia, Iraq, and Anatolia.",
+    "desc_ur": "فارس، عراق اور اناطولیہ پر حکومت کرنے والی طاقتور سنی مسلم سلطنت۔"
+  },
+  {
+    "id": "e10",
+    "name_en": "Delhi Sultanate",
+    "name_ur": "سلطنتِ دہلی",
+    "period_en": "1206 CE – 1526 CE",
+    "period_ur": "1206ء – 1526ء",
+    "desc_en": "A series of Muslim dynasties that ruled much of the Indian subcontinent.",
+    "desc_ur": "برصغیر کے بڑے حصے پر حکومت کرنے والی متعدد مسلم سلطنتوں کا مجموعہ۔"
+  },
+  {
+    "id": "e11",
+    "name_en": "Safavid Empire",
+    "name_ur": "سلطنتِ صفویہ",
+    "period_en": "1501 CE – 1736 CE",
+    "period_ur": "1501ء – 1736ء",
+    "desc_en": "A major Islamic empire that ruled Persia and developed its culture and architecture.",
+    "desc_ur": "فارس پر حکومت کرنے والی اہم اسلامی سلطنت جس نے ثقافت اور فنِ تعمیر کو فروغ دیا۔"
+  },
+  {
+    "id": "e12",
+    "name_en": "Almoravid Empire",
+    "name_ur": "سلطنتِ المرابطون",
+    "period_en": "1040 CE – 1147 CE",
+    "period_ur": "1040ء – 1147ء",
+    "desc_en": "A Berber Muslim empire that ruled North Africa and Al-Andalus.",
+    "desc_ur": "شمالی افریقہ اور اندلس پر حکومت کرنے والی بربر مسلم سلطنت۔"
+  },
+  {
+    "id": "e13",
+    "name_en": "Almohad Caliphate",
+    "name_ur": "خلافتِ الموحدون",
+    "period_en": "1121 CE – 1269 CE",
+    "period_ur": "1121ء – 1269ء",
+    "desc_en": "An Islamic caliphate that succeeded the Almoravids in North Africa and Spain.",
+    "desc_ur": "شمالی افریقہ اور اندلس میں المرابطون کے بعد قائم ہونے والی اسلامی خلافت۔"
+  },
+  {
+    "id": "e14",
+    "name_en": "Sokoto Caliphate",
+    "name_ur": "خلافتِ سوکوٹو",
+    "period_en": "1804 CE – 1903 CE",
+    "period_ur": "1804ء – 1903ء",
+    "desc_en": "One of the largest Islamic states in West Africa.",
+    "desc_ur": "مغربی افریقہ کی سب سے بڑی اسلامی ریاستوں میں سے ایک۔"
+  },
+  {
+    "id": "e15",
+    "name_en": "Timurid Empire",
+    "name_ur": "سلطنتِ تیموریہ",
+    "period_en": "1370 CE – 1507 CE",
+    "period_ur": "1370ء – 1507ء",
+    "desc_en": "An Islamic empire founded by Timur, known for art, architecture, and learning.",
+    "desc_ur": "امیر تیمور کی قائم کردہ اسلامی سلطنت، جو علم، فنِ تعمیر اور ثقافت کے لیے مشہور ہے۔"
+  }
+]}

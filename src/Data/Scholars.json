@@ -1,0 +1,158 @@
+{
+  "scholars": [
+    {
+      "id": "s1",
+      "name_en": "Imam Abu Hanifa (R.A.)",
+      "name_ur": "امام ابو حنیفہ رحمہ اللہ",
+      "period_en": "699 CE – 767 CE",
+      "period_ur": "80ھ – 150ھ",
+      "desc_en": "Founder of the Hanafi school of Islamic jurisprudence and one of the greatest scholars in Islamic history.",
+      "desc_ur": "فقہ حنفی کے بانی اور اسلامی تاریخ کے عظیم ترین فقہاء میں سے ایک۔",
+      "detail_en": "## Early Life\nImam Abu Hanifa was born in Kufa, Iraq. His original name was Nu'man ibn Thabit. He was known for honesty, intelligence, and a deep interest in knowledge.\n\n## Education\nHe studied under many great scholars, especially Hammad ibn Abi Sulayman, and became one of the greatest jurists of Islam.\n\n## Contributions\n• Founded the Hanafi school of jurisprudence.\n• Trained many outstanding students.\n• Emphasized reasoning alongside the Qur'an and Sunnah.\n• His legal opinions are followed by millions of Muslims today.\n\n## Famous Students\n• Imam Abu Yusuf\n• Imam Muhammad al-Shaybani\n\n## Special Qualities\n• Great jurist.\n• Honest merchant.\n• Strong worshipper.\n• Refused government positions to preserve justice.",
+      "detail_ur": "## ابتدائی زندگی\nامام ابو حنیفہ رحمہ اللہ کی ولادت کوفہ، عراق میں ہوئی۔ آپ کا اصل نام نعمان بن ثابت تھا۔ آپ اپنی دیانت، ذہانت اور علم سے محبت کے لیے مشہور تھے۔\n\n## تعلیم\nآپ نے متعدد جلیل القدر علماء سے علم حاصل کیا، خصوصاً امام حماد بن ابی سلیمان سے۔\n\n## خدمات\n• فقہ حنفی کی بنیاد رکھی۔\n• عظیم شاگرد تیار کیے۔\n• قرآن و سنت کی روشنی میں اجتہاد کو فروغ دیا۔\n• آج دنیا بھر میں لاکھوں مسلمان آپ کے فقہی اصولوں پر عمل کرتے ہیں۔"
+    },
+    {
+      "id": "s2",
+      "name_en": "Imam Malik ibn Anas (R.A.)",
+      "name_ur": "امام مالک بن انس رحمہ اللہ",
+      "period_en": "711 CE – 795 CE",
+      "period_ur": "93ھ – 179ھ",
+      "desc_en": "Founder of the Maliki school of Islamic jurisprudence and author of Al-Muwatta.",
+      "desc_ur": "فقہ مالکی کے بانی اور مؤطا امام مالک کے مصنف۔",
+      "detail_en": "## Early Life\nImam Malik was born in Madinah where he devoted his life to learning and teaching Islam.\n\n## Contributions\n• Founded the Maliki school.\n• Authored Al-Muwatta, one of the earliest collections of Hadith and Fiqh.\n• Preserved the practices of the people of Madinah.\n\n## Special Qualities\n• Deep respect for Hadith.\n• Humility and sincerity.\n• Great teacher of Islamic law.",
+      "detail_ur": "## ابتدائی زندگی\nامام مالک رحمہ اللہ مدینہ منورہ میں پیدا ہوئے اور پوری زندگی علم و حدیث کی خدمت میں گزاری۔\n\n## خدمات\n• فقہ مالکی کی بنیاد رکھی۔\n• مؤطا امام مالک تصنیف کی۔\n• اہلِ مدینہ کے عمل کو محفوظ کیا۔"
+    },
+    {
+      "id": "s3",
+      "name_en": "Imam Muhammad ibn Idris Al-Shafi'i (R.A.)",
+      "name_ur": "امام محمد بن ادریس شافعی رحمہ اللہ",
+      "period_en": "767 CE – 820 CE",
+      "period_ur": "150ھ – 204ھ",
+      "desc_en": "Founder of the Shafi'i school of Islamic jurisprudence and pioneer of the principles of Islamic law.",
+      "desc_ur": "فقہ شافعی کے بانی اور اصولِ فقہ کے عظیم امام۔",
+      "detail_en": "## Early Life\nImam Al-Shafi'i was born in Gaza and later studied in Makkah and Madinah.\n\n## Contributions\n• Founded the Shafi'i school.\n• Wrote Al-Risalah, the first comprehensive book on Usul al-Fiqh.\n• Combined Hadith and legal reasoning.\n\n## Special Qualities\n• Excellent memory.\n• Great scholar of Hadith and Fiqh.\n• Brilliant teacher and author.",
+      "detail_ur": "## ابتدائی زندگی\nامام شافعی رحمہ اللہ غزہ میں پیدا ہوئے اور مکہ و مدینہ میں علم حاصل کیا۔\n\n## خدمات\n• فقہ شافعی کی بنیاد رکھی۔\n• اصولِ فقہ پر پہلی جامع کتاب الرسالہ لکھی۔\n• حدیث اور فقہ کو مضبوط انداز میں یکجا کیا۔"
+    },
+    {
+      "id": "s4",
+      "name_en": "Imam Ahmad ibn Hanbal (R.A.)",
+      "name_ur": "امام احمد بن حنبل رحمہ اللہ",
+      "period_en": "780 CE – 855 CE",
+      "period_ur": "164ھ – 241ھ",
+      "desc_en": "Founder of the Hanbali school of jurisprudence and compiler of Musnad Ahmad.",
+      "desc_ur": "فقہ حنبلی کے بانی اور مسند احمد کے مصنف۔",
+      "detail_en": "## Early Life\nImam Ahmad was born in Baghdad and dedicated his life to collecting Hadith.\n\n## Contributions\n• Founded the Hanbali school.\n• Compiled Musnad Ahmad containing thousands of Hadith.\n• Remained steadfast during the Mihnah (trial).\n\n## Special Qualities\n• Patience.\n• Strong faith.\n• Love for the Sunnah.",
+      "detail_ur": "## ابتدائی زندگی\nامام احمد بن حنبل رحمہ اللہ بغداد میں پیدا ہوئے اور پوری زندگی حدیث کی خدمت میں گزاری۔\n\n## خدمات\n• فقہ حنبلی کی بنیاد رکھی۔\n• مسند احمد تصنیف کی۔\n• آزمائش کے دور میں حق پر ثابت قدم رہے۔"
+    },
+    {
+      "id": "s5",
+      "name_en": "Imam Muhammad ibn Ismail Al-Bukhari (R.A.)",
+      "name_ur": "امام محمد بن اسماعیل بخاری رحمہ اللہ",
+      "period_en": "810 CE – 870 CE",
+      "period_ur": "194ھ – 256ھ",
+      "desc_en": "The greatest compiler of authentic Hadith and author of Sahih al-Bukhari.",
+      "desc_ur": "صحیح بخاری کے مصنف اور احادیث کے عظیم محدث۔",
+      "detail_en": "## Early Life\nImam Bukhari was born in Bukhara and memorized Hadith from an early age.\n\n## Contributions\n• Compiled Sahih al-Bukhari.\n• Traveled across the Muslim world collecting authentic Hadith.\n• Established strict criteria for Hadith authenticity.\n\n## Special Qualities\n• Extraordinary memory.\n• Sincerity.\n• Dedication to preserving authentic Hadith.",
+      "detail_ur": "## ابتدائی زندگی\nامام بخاری رحمہ اللہ بخارا میں پیدا ہوئے اور بچپن ہی سے حدیث حفظ کرنا شروع کر دی۔\n\n## خدمات\n• صحیح بخاری تصنیف کی۔\n• صحیح احادیث جمع کرنے کے لیے طویل سفر کیے۔\n• حدیث کی جانچ کے سخت اصول مقرر کیے۔"
+    },
+    {
+      "id": "s6",
+      "name_en": "Imam Muslim ibn Al-Hajjaj (R.A.)",
+      "name_ur": "امام مسلم بن حجاج رحمہ اللہ",
+      "period_en": "821 CE – 875 CE",
+      "period_ur": "206ھ – 261ھ",
+      "desc_en": "Compiler of Sahih Muslim, one of the most authentic collections of Hadith.",
+      "desc_ur": "صحیح مسلم کے مصنف اور عظیم محدث۔",
+      "detail_en": "## Early Life\nImam Muslim was born in Nishapur and became one of the greatest scholars of Hadith.\n\n## Contributions\n• Compiled Sahih Muslim.\n• Carefully authenticated Hadith.\n• Studied under Imam Bukhari and other scholars.\n\n## Special Qualities\n• Precision.\n• Honesty.\n• Strong dedication to Hadith.",
+      "detail_ur": "## ابتدائی زندگی\nامام مسلم رحمہ اللہ نیشاپور میں پیدا ہوئے اور علم حدیث میں بلند مقام حاصل کیا۔\n\n## خدمات\n• صحیح مسلم تصنیف کی۔\n• احادیث کی تحقیق میں غیر معمولی احتیاط اختیار کی۔"
+    },
+    {
+      "id": "s7",
+      "name_en": "Imam Abu Dawood (R.A.)",
+      "name_ur": "امام ابو داؤد رحمہ اللہ",
+      "period_en": "817 CE – 889 CE",
+      "period_ur": "202ھ – 275ھ",
+      "desc_en": "Compiler of Sunan Abu Dawood, one of the six major Hadith collections.",
+      "desc_ur": "سنن ابو داؤد کے مصنف اور صحاح ستہ کے عظیم محدث۔",
+      "detail_en": "## Early Life\nBorn in Sistan, Imam Abu Dawood travelled extensively in search of Hadith.\n\n## Contributions\n• Compiled Sunan Abu Dawood.\n• Collected over 500,000 Hadith and selected around 4,800 authentic narrations.\n• Focused on Hadith related to Islamic rulings.\n\n## Special Qualities\n• Great Muhaddith.\n• Expert in Fiqh.\n• Dedicated his life to preserving the Sunnah.",
+      "detail_ur": "## ابتدائی زندگی\nامام ابو داؤد رحمہ اللہ سیستان میں پیدا ہوئے اور حدیث کی تلاش میں مختلف ممالک کا سفر کیا۔\n\n## خدمات\n• سنن ابو داؤد تصنیف کی۔\n• تقریباً پانچ لاکھ احادیث میں سے منتخب صحیح احادیث جمع کیں۔\n• فقہی احکام سے متعلق احادیث کو خصوصی اہمیت دی۔"
+    },
+    {
+      "id": "s8",
+      "name_en": "Imam At-Tirmidhi (R.A.)",
+      "name_ur": "امام ترمذی رحمہ اللہ",
+      "period_en": "824 CE – 892 CE",
+      "period_ur": "209ھ – 279ھ",
+      "desc_en": "Compiler of Jami' At-Tirmidhi and a renowned scholar of Hadith.",
+      "desc_ur": "جامع ترمذی کے مصنف اور جلیل القدر محدث۔",
+      "detail_en": "## Early Life\nBorn in Tirmidh, he studied under Imam Bukhari and other great scholars.\n\n## Contributions\n• Compiled Jami' At-Tirmidhi.\n• Classified Hadith according to authenticity.\n• Wrote books on Hadith sciences.\n\n## Special Qualities\n• Outstanding memory.\n• Expert in Hadith classification.\n• Humble and sincere scholar.",
+      "detail_ur": "## ابتدائی زندگی\nامام ترمذی رحمہ اللہ ترمذ میں پیدا ہوئے اور امام بخاری سمیت کئی علماء سے علم حاصل کیا۔\n\n## خدمات\n• جامع ترمذی تصنیف کی۔\n• احادیث کی درجہ بندی کی۔\n• علومِ حدیث پر اہم کتابیں لکھیں۔"
+    },
+    {
+      "id": "s9",
+      "name_en": "Imam An-Nasa'i (R.A.)",
+      "name_ur": "امام نسائی رحمہ اللہ",
+      "period_en": "829 CE – 915 CE",
+      "period_ur": "214ھ – 303ھ",
+      "desc_en": "Compiler of Sunan An-Nasa'i, one of the six authentic Hadith collections.",
+      "desc_ur": "سنن نسائی کے مصنف اور صحاح ستہ کے عظیم محدث۔",
+      "detail_en": "## Early Life\nBorn in Nasa, he travelled widely for the study of Hadith.\n\n## Contributions\n• Compiled Sunan An-Nasa'i.\n• Applied strict standards in selecting authentic Hadith.\n• Authored several works on Hadith.\n\n## Special Qualities\n• Precision.\n• Strong knowledge of narrators.\n• Dedication to authenticity.",
+      "detail_ur": "## ابتدائی زندگی\nامام نسائی رحمہ اللہ نسا میں پیدا ہوئے اور علم حدیث کے لیے وسیع سفر کیے۔\n\n## خدمات\n• سنن نسائی تصنیف کی۔\n• احادیث کے انتخاب میں انتہائی سخت معیار اختیار کیا۔"
+    },
+    {
+      "id": "s10",
+      "name_en": "Imam Ibn Majah (R.A.)",
+      "name_ur": "امام ابن ماجہ رحمہ اللہ",
+      "period_en": "824 CE – 887 CE",
+      "period_ur": "209ھ – 273ھ",
+      "desc_en": "Compiler of Sunan Ibn Majah, one of the six major Hadith collections.",
+      "desc_ur": "سنن ابن ماجہ کے مصنف اور صحاح ستہ کے عظیم محدث۔",
+      "detail_en": "## Early Life\nBorn in Qazvin, Imam Ibn Majah travelled throughout the Islamic world in pursuit of Hadith.\n\n## Contributions\n• Compiled Sunan Ibn Majah.\n• Preserved many valuable narrations.\n• Authored books on history and Tafsir.\n\n## Special Qualities\n• Great traveller for knowledge.\n• Trustworthy scholar.\n• Expert in Hadith.",
+      "detail_ur": "## ابتدائی زندگی\nامام ابن ماجہ رحمہ اللہ قزوین میں پیدا ہوئے اور حدیث کے حصول کے لیے طویل سفر کیے۔\n\n## خدمات\n• سنن ابن ماجہ تصنیف کی۔\n• قیمتی احادیث کو محفوظ کیا۔"
+    },
+    {
+      "id": "s11",
+      "name_en": "Imam An-Nawawi (R.A.)",
+      "name_ur": "امام نووی رحمہ اللہ",
+      "period_en": "1233 CE – 1277 CE",
+      "period_ur": "631ھ – 676ھ",
+      "desc_en": "Great scholar of Hadith, Fiqh, and author of Riyad as-Salihin and Forty Hadith.",
+      "desc_ur": "ریاض الصالحین اور اربعین نووی کے مصنف، عظیم محدث اور فقیہ۔",
+      "detail_en": "## Early Life\nBorn in Nawa, Syria, Imam Nawawi devoted his life to knowledge and worship.\n\n## Contributions\n• Wrote Riyad as-Salihin.\n• Compiled Forty Hadith.\n• Authored Al-Majmu'.\n\n## Special Qualities\n• Simplicity.\n• Sincerity.\n• Love for Hadith and Sunnah.",
+      "detail_ur": "## ابتدائی زندگی\nامام نووی رحمہ اللہ شام کے شہر نَوٰی میں پیدا ہوئے اور پوری زندگی علم و عبادت میں گزاری۔\n\n## خدمات\n• ریاض الصالحین تصنیف کی۔\n• اربعین نووی مرتب کی۔\n• المجموع جیسی عظیم کتاب لکھی۔"
+    },
+    {
+      "id": "s12",
+      "name_en": "Imam Ibn Kathir (R.A.)",
+      "name_ur": "امام ابن کثیر رحمہ اللہ",
+      "period_en": "1301 CE – 1373 CE",
+      "period_ur": "701ھ – 774ھ",
+      "desc_en": "Renowned scholar of Tafsir, Hadith, and Islamic history.",
+      "desc_ur": "تفسیر، حدیث اور اسلامی تاریخ کے عظیم عالم۔",
+      "detail_en": "## Early Life\nBorn in Busra, Syria, he studied under Imam Ibn Taymiyyah.\n\n## Contributions\n• Authored Tafsir Ibn Kathir.\n• Wrote Al-Bidayah wa An-Nihayah.\n• Served Islam through Tafsir and history.\n\n## Special Qualities\n• Expert in Qur'anic interpretation.\n• Historian.\n• Scholar of Hadith.",
+      "detail_ur": "## ابتدائی زندگی\nامام ابن کثیر رحمہ اللہ شام میں پیدا ہوئے اور امام ابن تیمیہ سے تعلیم حاصل کی۔\n\n## خدمات\n• تفسیر ابن کثیر لکھی۔\n• البدایہ والنہایہ تصنیف کی۔"
+    },
+    {
+      "id": "s13",
+      "name_en": "Imam Al-Ghazali (R.A.)",
+      "name_ur": "امام ابو حامد غزالی رحمہ اللہ",
+      "period_en": "1058 CE – 1111 CE",
+      "period_ur": "450ھ – 505ھ",
+      "desc_en": "One of the greatest scholars of Islam, known for theology, spirituality, and jurisprudence.",
+      "desc_ur": "اسلام کے عظیم علماء میں سے ایک، جو فقہ، عقیدہ اور تزکیۂ نفس کے لیے مشہور ہیں۔",
+      "detail_en": "## Early Life\nBorn in Tus, Persia, Imam Ghazali became one of the greatest scholars of his era.\n\n## Contributions\n• Authored Ihya Ulum al-Din.\n• Defended orthodox Islamic beliefs.\n• Revived Islamic spirituality.\n\n## Special Qualities\n• Deep wisdom.\n• Brilliant teacher.\n• Influential author.",
+      "detail_ur": "## ابتدائی زندگی\nامام غزالی رحمہ اللہ طوس میں پیدا ہوئے اور اپنے دور کے عظیم عالم بنے۔\n\n## خدمات\n• احیاء علوم الدین تصنیف کی۔\n• اسلامی عقائد اور اخلاق کی تجدید کی۔"
+    },
+    {
+      "id": "s14",
+      "name_en": "Shah Waliullah Dehlawi (R.A.)",
+      "name_ur": "شاہ ولی اللہ دہلوی رحمہ اللہ",
+      "period_en": "1703 CE – 1762 CE",
+      "period_ur": "1114ھ – 1176ھ",
+      "desc_en": "Great scholar and reformer of the Indian subcontinent.",
+      "desc_ur": "برصغیر کے عظیم محدث، مفسر اور مصلح۔",
+      "detail_en": "## Early Life\nBorn in Delhi, he devoted his life to Islamic scholarship and reform.\n\n## Contributions\n• Translated the Qur'an into Persian.\n• Authored Hujjatullah al-Balighah.\n• Revived Hadith studies in the subcontinent.\n\n## Special Qualities\n• Reformer.\n• Scholar of Hadith.\n• Influential teacher.",
+      "detail_ur": "## ابتدائی زندگی\nشاہ ولی اللہ دہلوی رحمہ اللہ دہلی میں پیدا ہوئے اور دین کی خدمت میں زندگی وقف کر دی۔\n\n## خدمات\n• قرآن مجید کا فارسی ترجمہ کیا۔\n• حجۃ اللہ البالغہ تصنیف کی۔\n• برصغیر میں علم حدیث کو فروغ دیا۔"
+    }
+  ]
+}

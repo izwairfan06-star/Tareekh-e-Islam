@@ -1,0 +1,78 @@
+.timelineSection {
+  max-width: 800px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+}
+
+.sectionTitle {
+  text-align: center;
+  color: var(--accent);
+  margin-bottom: 2rem;
+}
+
+.timeline {
+  position: relative;
+  border-left: 3px solid var(--accent);
+  margin-left: 20px;
+  padding-left: 20px;
+}
+
+body[dir='rtl'] .timeline {
+  border-left: none;
+  border-right: 3px solid var(--accent);
+  margin-left: unset;
+  margin-right: 20px;
+  padding-left: unset;
+  padding-right: 20px;
+}
+
+.timelineItem {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.marker {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  left: -29px;
+  top: 5px;
+}
+
+body[dir='rtl'] .marker {
+  left: unset;
+  right: -29px;
+}
+
+.content {
+  background-color: var(--bg-secondary);
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.year {
+  font-weight: bold;
+  color: var(--accent);
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.event {
+  margin: 0;
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+.noResults {
+  text-align: center;
+  color: var(--text-secondary);
+  font-style: italic;
+  padding: 2rem;
+  background-color: var(--bg-secondary);
+  border-radius: 8px;
+  border: 1px dashed var(--border-color);
+  max-width: 500px;
+  margin: 0 auto;
+}

@@ -1,0 +1,40 @@
+.searchWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 300px;
+}
+
+.input {
+  width: 100%;
+  padding: 0.5rem 2.5rem 0.5rem 1rem;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  border-radius: 20px;
+  outline: none;
+  font-size: 0.9rem;
+}
+
+body[dir='rtl'] .input {
+  padding: 0.5rem 1rem 0.5rem 2.5rem;
+}
+
+.input:focus {
+  border-color: var(--accent);
+}
+
+.clearBtn {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+body[dir='rtl'] .clearBtn {
+  right: unset;
+  left: 10px;
+}
