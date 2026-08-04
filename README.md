@@ -1,11 +1,7 @@
 # 📖 Tareekh-e-Islam (تاریخ اسلام)
 
 A modern, interactive, and responsive web archive designed to bring authentic Islamic historical events, timelines, and prominent figures to life. Built with **React** and **Vite**, this platform offers a seamless user experience with full bilingual support (English & Urdu), dynamic theme toggling (Dark/Light mode), dynamic search, and interactive detailed modal popups.
-
-## 🔗 Quick Links
-
-* **🚀 Live Demo:** [View Live Site](https://your-live-demo-link.vercel.app)
-* **💼 LinkedIn:** [Izwa Irfan](https://www.linkedin.com/in/izwa-irfan)
+* **💼 LinkedIn:** https://www.linkedin.com/posts/izwa-irfan-569967332_reactjs-vite-frontenddevelopment-activity-7489958378648174592-KEY9?utm_source=share&utm_medium=member_android&rcm=ACoAAFPKpGEBuWbTgf2n3Gb-7mn7LfcLoBtYRrw
 ## ✨ Key Features
 * **🌐 Bilingual Support (English & Urdu):** Seamlessly toggle between English and Urdu with custom typography and right-to-left (RTL) layout adjustments.
 * **🌓 Dark / Light Mode:** Built-in theme toggle for optimal viewing in any environment.
